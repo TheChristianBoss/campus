@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="interactions.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -74,6 +75,29 @@
       <li>Add a little lemon pepper seasoning to taste.</li>
       <li>Bring to a boil and simmer until the potatoes are tender and the chicken is fully cooked. Taste, adjust the seasoning, and serve.</li>
     </ol>
+  </section>
+
+  <section id="recipe-tools" hidden>
+    <h2>Recipe tools</h2>
+    <div class="box">
+      <h3>Cooking tip</h3>
+      <button id="tip-button" class="button" type="button" aria-expanded="false" aria-controls="cooking-tip">Show cooking tip</button>
+      <p id="cooking-tip" hidden>Cut the potatoes into similarly sized pieces so they cook evenly.</p>
+    </div>
+    <div class="box">
+      <h3>My shopping list</h3>
+      <p>Add ingredients you still need to buy. You can remove them when you are done.</p>
+      <form id="shopping-form" novalidate>
+        <div class="form-field">
+          <label for="shopping-input">Ingredient</label>
+          <input id="shopping-input" type="text" maxlength="100" required aria-describedby="shopping-error">
+          <p id="shopping-error" class="field-error" hidden></p>
+        </div>
+        <button class="button" type="submit">Add ingredient</button>
+      </form>
+      <ul id="shopping-list" class="shopping-list" aria-label="Shopping list" hidden></ul>
+      <p id="shopping-status" role="status">Your shopping list is empty.</p>
+    </div>
   </section>
 
   <section class="note">

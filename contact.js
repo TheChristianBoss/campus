@@ -31,10 +31,31 @@ if (contactForm) {
     error.hidden = true;
   }
 
-  nameField.addEventListener("input", () => clearError(nameField, "name-error"));
-  emailField.addEventListener("input", () => clearError(emailField, "email-error"));
-  messageField.addEventListener("input", () => clearError(messageField, "message-error"));
-  topicFields.forEach((field) => field.addEventListener("change", clearTopicError));
+  function updateFeedback() {
+    success.hidden = true;
+    if (!contactForm.querySelector('[aria-invalid="true"]')) {
+      feedback.hidden = true;
+    }
+  }
+
+  nameField.addEventListener("input", () => {
+    if (nameField.value.trim()) clearError(nameField, "name-error");
+    updateFeedback();
+  });
+  emailField.addEventListener("input", () => {
+    if (emailField.value.trim() && emailField.validity.valid) {
+      clearError(emailField, "email-error");
+    }
+    updateFeedback();
+  });
+  messageField.addEventListener("input", () => {
+    if (messageField.value.trim()) clearError(messageField, "message-error");
+    updateFeedback();
+  });
+  topicFields.forEach((field) => field.addEventListener("change", () => {
+    clearTopicError();
+    updateFeedback();
+  }));
 
   contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -84,8 +105,10 @@ if (contactForm) {
       return;
     }
 
-    success.textContent = "imagine doing your job";
+    success.textContent = "Your form was completed successfully. No message was sent."
     success.hidden = false;
     success.focus();
   });
+
+  contactForm.hidden = false;
 }
