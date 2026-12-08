@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1260" height="740" viewBox="0 0 1260 740" role="img" aria-labelledby="title desc">
 <title id="title">Three-page soup website wireframe</title><desc id="desc">Home, Recipe, and About layouts and intended palette and fonts.</desc>
 <rect width="1260" height="740" fill="#f8f3e7"/>
-<text x="45" y="53" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#24372c">My Special Soup — site wireframe</text>
+<text x="45" y="53" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#24372c">My Special Soup: site wireframe</text>
 <text x="45" y="84" font-family="Arial,sans-serif" font-size="15" fill="#536556">Three linked responsive pages · mobile sections stack vertically</text>
 <g font-family="Arial,sans-serif" font-size="16" fill="#24372c" stroke="#b6c1af" stroke-width="2">
  <rect x="45" y="120" width="355" height="485" rx="12" fill="#fffaf0"/>
