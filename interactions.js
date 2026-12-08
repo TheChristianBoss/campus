@@ -77,39 +77,3 @@ if (shoppingForm) {
 
   document.querySelector("#recipe-tools").hidden = false;
 }
-
-// About page: fetch public repository information on request.
-const projectButton = document.querySelector("#project-button");
-
-if (projectButton) {
-  const projectStatus = document.querySelector("#project-status");
-  const projectDetails = document.querySelector("#project-details");
-  let loading = false;
-
-  projectButton.addEventListener('click', async () => {
-    if (loading) return;
-    loading = true;
-    projectButton.setAttribute("aria-disabled", "true");
-    projectStatus.textContent = "Loading GitHub information...";
-    projectDetails.hidden = true;
-
-    try {
-      const response = await fetch("https://api.github.com/repos/TheChristianBoss/campus");
-      if (!response.ok) throw new Error("GitHub request failed");
-      const project = await response.json();
-
-      document.querySelector("#project-name").textContent = "Repository: " + project.full_name;
-      document.querySelector("#project-language").textContent = "Main language: " + (project.language || "Not listed");
-      document.querySelector("#project-stars").textContent = "GitHub stars: " + project.stargazers_count;
-      projectDetails.hidden = false;
-      projectStatus.textContent = "GitHub information loaded.";
-    } catch (error) {
-      projectStatus.textContent = "Could not load GitHub information. Please try again later.";
-    } finally {
-      loading = false;
-      projectButton.removeAttribute("aria-disabled");
-    }
-  });
-
-  document.querySelector("#project-info").hidden = false;
-}

@@ -52,7 +52,6 @@ Use WAVE on each published page after GitHub Pages updates:
 - Recipe page: typing an ingredient changes its input background and border using a CSS class.
 - Recipe page: the shopping form adds items with `createElement` and `appendChild`, and each item can be removed. A status message announces changes.
 - About page: the practice contact form prevents submission, validates required fields and email, shows accessible inline errors, and clears errors when corrected.
-- About page: the optional GitHub API button uses `fetch()` to display live public repository information, with loading, success, and failure states.
 
 All controls are native buttons and form fields and support keyboard interaction. The shopping list is temporary and resets on reload; the contact form never sends a message.
 
@@ -62,5 +61,4 @@ All controls are native buttons and form fields and support keyboard interaction
 - Type an ingredient, confirm the input changes style, add it with Enter, then remove it using the keyboard.
 - Submit the empty shopping form and correct the error.
 - Submit an empty contact form, correct its fields, test an invalid email, then complete the form.
-- Load GitHub information; if the request fails, confirm that the error is displayed on the page.
 - Check the browser console for errors and repeat accessibility checks on the updated pages.

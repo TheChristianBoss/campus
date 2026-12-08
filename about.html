@@ -9,7 +9,6 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="contact.js?v=20261128" defer></script>
-  <script src="interactions.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -35,16 +34,9 @@
     <p>Next, I add diced chicken breast, potatoes, canned carrots, onion, and lemon pepper.</p>
   </section>
 
-  <section class="note">
-    <h2>About this website</h2>
-    <p>I made this website to share the recipe and practice building pages with HTML and CSS.</p>
-  
-  </section>
-
   <section class="contact-section" aria-labelledby="contact-heading">
     <h2 id="contact-heading">Contact</h2>
-    <p>Have a recipe question or website suggestion? Fill out this practice form. It checks your answers but does not send a message.</p>
-    <noscript><p>The practice form needs JavaScript to check your answers. Nothing will be sent.</p></noscript>
+    <noscript><p>JavaScript is required to check the form. No message will be sent.</p></noscript>
     <form id="contact-form" novalidate hidden>
       <div id="form-feedback" class="form-feedback" role="alert" hidden></div>
 
@@ -73,23 +65,12 @@
         <p id="message-error" class="field-error" hidden></p>
       </div>
 
+      <p class="form-note">This form checks your message without sending it.</p>
       <button class="button" type="submit">Check my message</button>
       <p id="form-success" class="form-success" role="status" tabindex="-1" hidden></p>
     </form>
   </section>
 
-  <section id="project-info" class="note" hidden>
-    <h2>Live project information</h2>
-    <p>Get the latest public information about this website's GitHub repository.</p>
-    <button id="project-button" class="button" type="button">Load GitHub information</button>
-    <p id="project-status" role="status"></p>
-    <div id="project-details" hidden>
-      <p id="project-name"></p>
-      <p id="project-language"></p>
-      <p id="project-stars"></p>
-      <a href="https://github.com/TheChristianBoss/campus">View the project on GitHub</a>
-    </div>
-  </section>
 </main>
 <footer>
   <div class="container">
