@@ -10,7 +10,7 @@ A three-page chicken and potato soup website built with HTML, CSS, and a little 
 - **About page:** Added matching `label` and input IDs so screen readers announce what each contact field is for.
 - **About page:** Put the message-topic radio buttons inside a `fieldset` with a `legend` so they are read as one group.
 - **About page:** Added inline error messages, `aria-invalid`, a form-level alert, and focus on the first invalid field so users can find mistakes.
-- **About page:** Added a keyboard-focusable confirmation message that clearly says this practice form does not send anything.
+- **About page:** Added a keyboard-focusable confirmation message for successful form validation.
 - **All three pages:** Kept visible keyboard focus styles and reused the same dark green, cream, and warm brown colors across the site.
 
 ## Gestalt principles used

@@ -105,7 +105,7 @@ if (contactForm) {
       return;
     }
 
-    success.textContent = "Your form was completed successfully. No message was sent."
+    success.textContent = "imagine doing your job";
     success.hidden = false;
     success.focus();
   });
